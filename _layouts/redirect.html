@@ -1,0 +1,18 @@
+{% comment %}
+    A page that moved: the old path sends the browser on to `page.to`, so a
+    link already out there (an App Store listing, an older build's Settings)
+    keeps working. GitHub Pages can't answer with a real redirect.
+{% endcomment %}{% assign target = page.to | relative_url %}<!DOCTYPE html>
+<html lang="en-us">
+<head>
+	<meta charset="utf-8">
+	<title>Moved</title>
+	<meta http-equiv="refresh" content="0; url={{ target }}">
+	<link rel="canonical" href="{{ page.to | absolute_url }}">
+	<meta name="robots" content="noindex">
+	<script>location.replace("{{ target }}" + location.hash);</script>
+</head>
+<body>
+	<p>This page has moved to <a href="{{ target }}">{{ page.to | absolute_url }}</a>.</p>
+</body>
+</html>

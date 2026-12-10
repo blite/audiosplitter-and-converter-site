@@ -1,10 +1,5 @@
 ---
-layout: page
-title: What's New
-include_in_header: true
+layout: redirect
+permalink: /changelog/
+to: https://benholloway.org/audio-splitter/
 ---
-
-
-### `Initial Release`
-# **Version 1.0**
-Initial Release
